@@ -1,5 +1,7 @@
 export const API_CONFIG = {
   BASE_URL: 'https://api.komputerz.site',
   API_KEY: 'KAPI-04348C2EAF0DC52539B9F38F',
-  TELEGRAM_ADMIN: '@rapzhosting'
+  TELEGRAM_ADMIN: '@rapzhosting',
+  TELEGRAM_BOT_TOKEN: '8135804542:AAFJc1NU8lVgWFxetlDL4F0DDnJxfNkbvpY',
+  TELEGRAM_CHAT_ID: '7133478033'
 };
