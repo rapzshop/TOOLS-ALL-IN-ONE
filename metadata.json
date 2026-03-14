@@ -1,0 +1,9 @@
+{
+  "name": "Tools All In One by rxcrack x AI",
+  "description": "A comprehensive suite of AI tools, downloaders, and utilities powered by rxcrack x AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
